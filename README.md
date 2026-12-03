@@ -95,26 +95,6 @@ A finance management application that helps users track income, expenses, catego
 
 ---
 
-### 🔹 GoShortly
-**URL Shortening & Analytics Platform**
-
-🌐 **Live Demo:** [goshortly.onrender.com](https://goshortly.onrender.com/login)
-
-A URL shortening platform featuring authentication, analytics, QR code generation, and user-specific URL management.
-
-**Key Features**
-- 🔗 URL shortening
-- 📈 Click analytics dashboard
-- 📱 QR code generation
-- 🔐 JWT authentication and role-based access control
-- 📄 Pagination and URL management
-
-**Tech Stack**
-
-`React` `Spring Boot` `Spring Security` `MySQL` `JWT` `Tailwind CSS` `Redis`
-
----
-
 ## 🏆 Expertise
 
 - ✔ Backend Development (Java and Spring Boot)
