@@ -58,7 +58,7 @@ An AI-powered platform designed to help developers explore GitHub repositories, 
 ### 🔹 CloudShare
 **Secure Cloud Storage & File Sharing Platform**
 
-🌐 **Live Demo:** [cloudshare.co.in](https://www.cloudshare.co.in/)
+🌐 **Live Demo:** [cloudshare.co.in](https://cloudshare-sepia.vercel.app/)
 
 A full-stack cloud storage platform enabling secure file uploads, downloads, and public/private sharing with a credit-based premium model.
 
