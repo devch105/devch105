@@ -34,7 +34,7 @@ Software Engineer passionate about building <b>scalable backend systems</b>, dis
 ### 🔹 GitCrawler
 **AI-Powered GitHub Repository Intelligence Platform**
 
-🌐 **Live Demo:** [GitCrawler](https://gitcralwer-ui.vercel.app/)
+🌐 **Live Demo:** [GitCrawler](https://gitcrawler-ui.vercel.app/)
 
 An AI-powered platform designed to help developers explore GitHub repositories, understand codebases, and interact with repository-related information through AI-assisted workflows.
 
